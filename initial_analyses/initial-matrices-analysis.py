@@ -21,14 +21,14 @@ symptoms = pd.read_csv(NODE_DIR / "Symptom.tsv", sep="\t")
 DaG = sp.load_npz(EDGE_DIR / "DaG.sparse.npz")  # Disease-associates-Gene
 DpS = sp.load_npz(EDGE_DIR / "DpS.sparse.npz")  # Disease-presents-Symptom
 
-print("Disease nodes:", len(diseases))
-print("Gene nodes:", len(genes))
-print("Symptom nodes:", len(symptoms))
+# print("Disease nodes:", len(diseases))
+# print("Gene nodes:", len(genes))
+# print("Symptom nodes:", len(symptoms))
 
-print("\nDisease-Gene matrix:", DaG.shape)
-print("Disease-Symptom matrix:", DpS.shape)
+# print("\nDisease-Gene matrix:", DaG.shape)
+# print("Disease-Symptom matrix:", DpS.shape)
 
-# Basic statistics function
+#---------------- Basic Statistics Function ----------------
 def matrix_statistics(M, label):
     n_diseases, n_features = M.shape
     total_edges = M.nnz                 # num of nonzero entries
@@ -58,11 +58,12 @@ def matrix_statistics(M, label):
 
     return disease_degrees, feature_degrees
 
+
 # Basic statistics
 DaG_disease_degree, DaG_gene_degree = matrix_statistics(DaG, "Disease-Gene Associations")
 DpS_disease_degree, DpS_symptom_degree = matrix_statistics(DpS, "Disease-Symptom Associations")
 
-# Degree distribution plots
+# Degree distribution plots for DaG & DpS
 plt.figure(figsize=(8, 5))
 plt.hist(DaG_disease_degree, bins=50)
 plt.xlabel("Number of associated genes")
@@ -76,3 +77,4 @@ plt.xlabel("Number of associated symptoms")
 plt.ylabel("Number of diseases")
 plt.title("Disease-Symptom Degree Distribution")
 plt.show()
+
