@@ -1,0 +1,5 @@
+case,disease_1_id,disease_1,disease_2_id,disease_2,gene_count_1,gene_count_2,gene_shared,gene_union,gene_jaccard_stored,gene_both_have_data,gene_jaccard_defined,symptom_count_1,symptom_count_2,symptom_shared,symptom_union,symptom_jaccard_stored,symptom_both_have_data,symptom_jaccard_defined
+psoriasis,DOID:8893,psoriasis,DOID:9008,psoriatic arthritis,92,26,23,95,0.24210526315789474,True,True,25,6,6,25,0.24,True,True
+inflammatory_bowel_disease,DOID:8577,ulcerative colitis,DOID:8778,Crohn's disease,121,120,46,195,0.2358974358974359,True,True,25,25,16,34,0.47058823529411764,True,True
+missing_gene_coverage,DOID:10153,ileum cancer,DOID:13499,jejunal cancer,0,0,0,0,0.0,False,False,5,7,4,8,0.5,True,True
+small_gene_sets,DOID:11239,appendix cancer,DOID:1245,vulva cancer,4,6,2,8,0.25,True,True,3,8,0,11,0.0,True,True

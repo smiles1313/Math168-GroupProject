@@ -1,0 +1,10 @@
+network,disease_id,disease,raw_association_count,reason
+disease_gene,DOID:10153,ileum cancer,0,no recorded associations
+disease_gene,DOID:10811,nasal cavity cancer,4,no shared features with another disease
+disease_gene,DOID:11920,tracheal cancer,1,no shared features with another disease
+disease_gene,DOID:13499,jejunal cancer,0,no recorded associations
+disease_gene,DOID:9917,pleural cancer,0,no recorded associations
+disease_symptom,DOID:0060073,lymphatic system cancer,0,no recorded associations
+disease_symptom,DOID:10811,nasal cavity cancer,0,no recorded associations
+disease_symptom,DOID:5099,middle ear cancer,0,no recorded associations
+disease_symptom,DOID:9917,pleural cancer,0,no recorded associations

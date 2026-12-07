@@ -1,0 +1,98 @@
+case,feature_type,feature_id,feature_name,feature_matrix_position
+psoriasis,Gene,1401,CRP,984
+psoriasis,Gene,1636,ACE,1150
+psoriasis,Gene,3106,HLA-B,2115
+psoriasis,Gene,3107,HLA-C,2116
+psoriasis,Gene,3123,HLA-DRB1,2130
+psoriasis,Gene,3593,IL12B,2399
+psoriasis,Gene,3596,IL13,2402
+psoriasis,Gene,3600,IL15,2405
+psoriasis,Gene,3605,IL17A,2409
+psoriasis,Gene,4843,NOS2,3232
+psoriasis,Gene,5966,REL,4062
+psoriasis,Gene,7124,TNF,4919
+psoriasis,Gene,7133,TNFRSF1B,4926
+psoriasis,Gene,10758,TRAF3IP2,7372
+psoriasis,Gene,26525,IL36RN,8904
+psoriasis,Gene,51268,PIPOX,9704
+psoriasis,Gene,51561,IL23A,9888
+psoriasis,Gene,54620,FBXL19,10212
+psoriasis,Gene,56246,MRAP,11175
+psoriasis,Gene,79092,CARD14,12378
+psoriasis,Gene,149233,IL23R,15715
+psoriasis,Gene,353143,LCE3B,17814
+psoriasis,Gene,353144,LCE3C,17815
+inflammatory_bowel_disease,Gene,213,ALB,147
+inflammatory_bowel_disease,Gene,639,PRDM1,435
+inflammatory_bowel_disease,Gene,920,CD4,646
+inflammatory_bowel_disease,Gene,973,CD79A,692
+inflammatory_bowel_disease,Gene,1235,CCR6,869
+inflammatory_bowel_disease,Gene,1401,CRP,984
+inflammatory_bowel_disease,Gene,1670,DEFA5,1177
+inflammatory_bowel_disease,Gene,3383,ICAM1,2296
+inflammatory_bowel_disease,Gene,3458,IFNG,2339
+inflammatory_bowel_disease,Gene,3553,IL1B,2369
+inflammatory_bowel_disease,Gene,3569,IL6,2383
+inflammatory_bowel_disease,Gene,3576,CXCL8,2388
+inflammatory_bowel_disease,Gene,3586,IL10,2393
+inflammatory_bowel_disease,Gene,3593,IL12B,2399
+inflammatory_bowel_disease,Gene,3600,IL15,2405
+inflammatory_bowel_disease,Gene,3605,IL17A,2409
+inflammatory_bowel_disease,Gene,3717,JAK2,2500
+inflammatory_bowel_disease,Gene,4057,LTF,2747
+inflammatory_bowel_disease,Gene,4353,MPO,2960
+inflammatory_bowel_disease,Gene,4485,MST1,2987
+inflammatory_bowel_disease,Gene,5334,PLCL1,3593
+inflammatory_bowel_disease,Gene,5734,PTGER4,3899
+inflammatory_bowel_disease,Gene,5743,PTGS2,3906
+inflammatory_bowel_disease,Gene,5771,PTPN2,3919
+inflammatory_bowel_disease,Gene,6400,SEL1L,4353
+inflammatory_bowel_disease,Gene,6556,SLC11A1,4476
+inflammatory_bowel_disease,Gene,6583,SLC22A4,4501
+inflammatory_bowel_disease,Gene,6584,SLC22A5,4502
+inflammatory_bowel_disease,Gene,6774,STAT3,4661
+inflammatory_bowel_disease,Gene,7099,TLR4,4901
+inflammatory_bowel_disease,Gene,7124,TNF,4919
+inflammatory_bowel_disease,Gene,8767,RIPK2,5821
+inflammatory_bowel_disease,Gene,8807,IL18RAP,5852
+inflammatory_bowel_disease,Gene,9231,DLG5,6157
+inflammatory_bowel_disease,Gene,9966,TNFSF15,6745
+inflammatory_bowel_disease,Gene,10320,IKZF1,7035
+inflammatory_bowel_disease,Gene,23308,ICOSLG,8210
+inflammatory_bowel_disease,Gene,51561,IL23A,9888
+inflammatory_bowel_disease,Gene,55054,ATG16L1,10493
+inflammatory_bowel_disease,Gene,64127,NOD2,12005
+inflammatory_bowel_disease,Gene,64170,CARD9,12019
+inflammatory_bowel_disease,Gene,94103,ORMDL3,14336
+inflammatory_bowel_disease,Gene,149233,IL23R,15715
+inflammatory_bowel_disease,Gene,150962,PUS10,15788
+inflammatory_bowel_disease,Gene,159296,NKX2-3,16014
+inflammatory_bowel_disease,Gene,345611,IRGM,17708
+small_gene_sets,Gene,3855,KRT7,2614
+small_gene_sets,Gene,54474,KRT20,10136
+psoriasis,Symptom,D001416,Back Pain,32
+psoriasis,Symptom,D004487,Edema,87
+psoriasis,Symptom,D005221,Fatigue,98
+psoriasis,Symptom,D010146,Pain,189
+psoriasis,Symptom,D018771,Arthralgia,295
+psoriasis,Symptom,D019547,Neck Pain,302
+inflammatory_bowel_disease,Symptom,D000006,"Abdomen, Acute",0
+inflammatory_bowel_disease,Symptom,D003085,Colic,54
+inflammatory_bowel_disease,Symptom,D003248,Constipation,60
+inflammatory_bowel_disease,Symptom,D003967,Diarrhea,69
+inflammatory_bowel_disease,Symptom,D004415,Dyspepsia,80
+inflammatory_bowel_disease,Symptom,D005183,Failure to Thrive,96
+inflammatory_bowel_disease,Symptom,D005334,Fever,104
+inflammatory_bowel_disease,Symptom,D005335,Fever of Unknown Origin,105
+inflammatory_bowel_disease,Symptom,D009325,Nausea,179
+inflammatory_bowel_disease,Symptom,D011602,Psychophysiologic Disorders,209
+inflammatory_bowel_disease,Symptom,D011695,"Purpura, Schoenlein-Henoch",213
+inflammatory_bowel_disease,Symptom,D012877,Skin Manifestations,230
+inflammatory_bowel_disease,Symptom,D014839,Vomiting,260
+inflammatory_bowel_disease,Symptom,D015746,Abdominal Pain,270
+inflammatory_bowel_disease,Symptom,D016553,"Purpura, Thrombocytopenic, Idiopathic",277
+inflammatory_bowel_disease,Symptom,D018771,Arthralgia,295
+missing_gene_coverage,Symptom,D000006,"Abdomen, Acute",0
+missing_gene_coverage,Symptom,D003967,Diarrhea,69
+missing_gene_coverage,Symptom,D015746,Abdominal Pain,270
+missing_gene_coverage,Symptom,D018589,Gastroparesis,293
