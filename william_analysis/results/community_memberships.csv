@@ -1,0 +1,132 @@
+disease_id,disease,gene_jaccard,symptom_jaccard,gene_shared_count,symptom_shared_count
+DOID:0050156,idiopathic pulmonary fibrosis,3,4,2,4
+DOID:0050425,restless legs syndrome,4,2,3,2
+DOID:0050741,alcohol dependence,4,2,3,2
+DOID:0050742,nicotine dependence,4,2,3,2
+DOID:0060119,pharynx cancer,1,3,1,3
+DOID:10021,duodenum cancer,1,1,1,1
+DOID:1024,leprosy,2,3,2,3
+DOID:10283,prostate cancer,1,1,1,1
+DOID:10534,stomach cancer,1,1,1,1
+DOID:10608,celiac disease,2,1,2,1
+DOID:10652,Alzheimer's disease,3,2,3,2
+DOID:10763,hypertension,3,2,3,2
+DOID:10871,age related macular degeneration,3,3,3,3
+DOID:1094,attention deficit hyperactivity disorder,4,2,3,2
+DOID:10941,intracranial aneurysm,3,3,3,3
+DOID:10976,membranous glomerulonephritis,2,1,2,1
+DOID:11054,urinary bladder cancer,1,1,1,1
+DOID:11119,Gilles de la Tourette syndrome,4,2,3,2
+DOID:1115,sarcoma,1,4,1,1
+DOID:11239,appendix cancer,1,1,1,1
+DOID:11476,osteoporosis,3,3,3,3
+DOID:11555,Fuchs' endothelial dystrophy,3,3,3,3
+DOID:11612,polycystic ovary syndrome,3,2,3,2
+DOID:11615,penile cancer,1,1,1,1
+DOID:11714,gestational diabetes,3,2,3,2
+DOID:11819,ureter cancer,1,1,1,1
+DOID:119,vaginal cancer,2,1,1,1
+DOID:1192,peripheral nervous system neoplasm,1,3,1,3
+DOID:11920,tracheal cancer,5,4,4,4
+DOID:11934,head and neck cancer,1,3,1,3
+DOID:11949,Creutzfeldt-Jakob disease,2,2,2,2
+DOID:12185,otosclerosis,3,3,2,3
+DOID:12236,primary biliary cirrhosis,2,1,2,1
+DOID:12306,vitiligo,2,2,2,2
+DOID:12361,Graves' disease,2,3,2,3
+DOID:12365,malaria,2,1,2,1
+DOID:1245,vulva cancer,1,1,1,1
+DOID:12849,autistic disorder,4,2,3,2
+DOID:12930,dilated cardiomyopathy,3,2,3,2
+DOID:12995,conduct disorder,4,2,3,2
+DOID:1312,focal segmental glomerulosclerosis,3,2,3,2
+DOID:13189,gout,4,1,2,1
+DOID:1319,brain cancer,1,3,1,3
+DOID:13223,uterine fibroid,1,1,1,1
+DOID:1324,lung cancer,1,4,1,1
+DOID:13241,Behcet's disease,2,3,2,3
+DOID:13378,Kawasaki disease,2,1,2,1
+DOID:14004,thoracic aortic aneurysm,3,4,3,4
+DOID:14221,metabolic syndrome X,3,2,3,2
+DOID:14227,azoospermia,3,2,3,2
+DOID:14268,sclerosing cholangitis,3,1,2,1
+DOID:14330,Parkinson's disease,4,2,3,2
+DOID:1459,hypothyroidism,3,3,3,2
+DOID:1595,endogenous depression,4,2,3,2
+DOID:1612,breast cancer,1,1,1,1
+DOID:1686,glaucoma,3,3,3,3
+DOID:1725,peritoneum cancer,1,1,1,1
+DOID:175,vascular cancer,1,4,1,1
+DOID:1781,thyroid cancer,1,4,1,4
+DOID:1790,malignant mesothelioma,1,1,1,1
+DOID:1793,pancreatic cancer,1,1,1,1
+DOID:1826,epilepsy syndrome,4,2,3,2
+DOID:184,bone cancer,1,3,1,3
+DOID:1909,melanoma,1,3,1,1
+DOID:1936,atherosclerosis,3,2,3,2
+DOID:1964,fallopian tube cancer,1,1,1,1
+DOID:1993,rectum cancer,1,1,1,1
+DOID:2043,hepatitis B,2,1,2,1
+DOID:216,dental caries,2,2,2,2
+DOID:2174,ocular cancer,1,3,1,3
+DOID:219,colon cancer,1,1,1,1
+DOID:2355,anemia,2,1,2,1
+DOID:2377,multiple sclerosis,2,3,2,3
+DOID:2394,ovarian cancer,1,1,1,1
+DOID:2531,hematologic cancer,1,1,1,1
+DOID:2596,larynx cancer,1,4,1,4
+DOID:263,kidney cancer,1,1,1,1
+DOID:2841,asthma,2,4,2,4
+DOID:2986,IgA glomerulonephritis,3,1,2,1
+DOID:2994,germ cell cancer,1,3,1,3
+DOID:2998,testicular cancer,1,1,1,1
+DOID:3070,malignant glioma,1,3,1,3
+DOID:3083,chronic obstructive pulmonary disease,2,4,2,4
+DOID:3121,gallbladder cancer,1,1,1,1
+DOID:3277,thymus cancer,1,4,1,4
+DOID:3310,atopic dermatitis,2,1,2,4
+DOID:3312,bipolar disorder,4,2,3,2
+DOID:332,amyotrophic lateral sclerosis,3,3,3,3
+DOID:3393,coronary artery disease,3,2,3,2
+DOID:3565,meningioma,1,3,1,3
+DOID:3571,liver cancer,1,1,1,1
+DOID:363,uterine cancer,1,1,1,1
+DOID:3953,adrenal gland cancer,1,1,1,1
+DOID:4045,muscle cancer,1,3,1,3
+DOID:4159,skin cancer,1,1,1,1
+DOID:418,systemic scleroderma,2,3,2,1
+DOID:4362,cervical cancer,1,1,1,1
+DOID:4481,allergic rhinitis,2,4,2,4
+DOID:4606,bile duct cancer,1,1,1,1
+DOID:4989,pancreatitis,2,1,2,1
+DOID:5041,esophageal cancer,1,4,1,1
+DOID:5408,Paget's disease of bone,3,3,2,3
+DOID:5419,schizophrenia,4,2,3,2
+DOID:5559,mediastinal cancer,3,4,3,4
+DOID:5612,spinal cancer,1,3,1,3
+DOID:585,nephrolithiasis,4,1,3,1
+DOID:5875,retroperitoneal cancer,1,1,1,1
+DOID:594,panic disorder,4,2,3,2
+DOID:635,acquired immunodeficiency syndrome,2,1,2,1
+DOID:6364,migraine,4,3,3,3
+DOID:7147,ankylosing spondylitis,2,3,2,3
+DOID:7148,rheumatoid arthritis,2,3,2,1
+DOID:7693,abdominal aortic aneurysm,3,1,3,1
+DOID:784,chronic kidney failure,3,2,3,2
+DOID:824,periodontitis,2,2,2,2
+DOID:8398,osteoarthritis,3,3,2,3
+DOID:8577,ulcerative colitis,2,1,2,1
+DOID:8778,Crohn's disease,2,1,2,1
+DOID:8850,salivary gland cancer,1,3,1,3
+DOID:8893,psoriasis,2,1,2,1
+DOID:8986,narcolepsy,2,2,2,2
+DOID:90,degenerative disc disease,3,1,2,1
+DOID:9008,psoriatic arthritis,2,1,2,1
+DOID:9074,systemic lupus erythematosus,2,1,2,1
+DOID:9206,Barrett's esophagus,1,2,1,2
+DOID:9296,cleft lip,1,2,1,2
+DOID:9352,type 2 diabetes mellitus,3,2,3,2
+DOID:9744,type 1 diabetes mellitus,2,2,2,2
+DOID:9835,refractive error,1,3,1,3
+DOID:986,alopecia areata,2,1,2,2
+DOID:9970,obesity,3,2,3,2

@@ -1,0 +1,7 @@
+disease_id,disease,gene_count,symptom_count
+DOID:0060073,lymphatic system cancer,9,0
+DOID:10153,ileum cancer,0,5
+DOID:10811,nasal cavity cancer,4,0
+DOID:13499,jejunal cancer,0,7
+DOID:5099,middle ear cancer,1,0
+DOID:9917,pleural cancer,0,0
