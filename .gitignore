@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# Keep the main report figures and tables.
+results/*
+!results/01_gene_vs_symptom.pdf
+!results/03_community_overlap.pdf
+!results/community_memberships.csv
+!results/community_summary.csv
+!results/community_agreement.csv
+!results/threshold_sensitivity.csv
+!results/excluded_diseases.csv
