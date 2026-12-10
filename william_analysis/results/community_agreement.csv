@@ -1,0 +1,5 @@
+partition_1,partition_2,adjusted_rand_index
+gene_jaccard,symptom_jaccard,0.11981014328724104
+gene_shared_count,symptom_shared_count,0.2204841229966402
+gene_jaccard,gene_shared_count,0.7599166705718461
+symptom_jaccard,symptom_shared_count,0.8059018260135128
