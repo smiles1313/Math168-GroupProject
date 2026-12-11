@@ -28,7 +28,9 @@ def main():
     repo, out = args.repo.resolve(), args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     hetmat = repo / "hetionet-v1.0.hetmat"
-    outputs = repo / "network_outputs"
+    outputs = repo / "sophia_analysis" / "network_outputs"
+    if not outputs.is_dir():
+        outputs = repo / "network_outputs"
     consumed = []
 
     def track(path):
